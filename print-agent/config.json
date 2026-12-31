@@ -1,0 +1,6 @@
+{
+  "counterPrinter": { "name": "BlackCopper 80mm Series" },
+  "kitchenPrinter": { "ip": "192.168.1.87", "port": 9100 },
+  "kitchenMode": "separate",
+  "kitchenColumns": 48
+}
