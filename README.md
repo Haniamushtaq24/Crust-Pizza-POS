@@ -72,7 +72,7 @@ The objective of this project is to develop a practical restaurant management so
 
 👩‍💻 Developer
 
-Developed by: Your Name
+Developed by: Hania Mushtaq
 
 Software Engineering Student
 
